@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.png">
-  <img src="banner-dark.png" alt="Ayman Raafat, computer and AI student and web developer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark-v2.png">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light-v2.png">
+  <img src="banner-light-v2.png" alt="Ayman Raafat, computer and AI student and web developer" width="100%">
 </picture>
 
 <div align="center">
