@@ -1,8 +1,10 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.png">
+  <img src="banner-dark.png" alt="Ayman Raafat, computer and AI student and web developer" width="100%">
+</picture>
+
 <div align="center">
-
-# Ayman Raafat
-
-**Computer and AI student · Web developer**
 
 Sohag University · Egypt
 
